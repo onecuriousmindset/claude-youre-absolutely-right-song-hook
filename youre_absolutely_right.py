@@ -64,7 +64,7 @@ try:
     if matches_you_are_absolutely_right(claude_text):
         # Get the directory where this script is located
         script_dir = os.path.dirname(os.path.abspath(__file__))
-        audio_path = os.path.join(script_dir, "claude_says_I'm_right.mp3")
+        audio_path = os.path.join(script_dir, "claude_says_Im_right.mp3")
         subprocess.run(['afplay', audio_path])
         
 except Exception:
