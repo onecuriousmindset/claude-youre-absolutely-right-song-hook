@@ -2,7 +2,7 @@
 
 Plays an audio clip whenever Claude responds with "You're absolutely right".
 
-## Method 1: Automated Setup
+## Method 1:
 
 ```bash
 git clone https://github.com/yourusername/claude-youre-absolutely-right-song-hook.git
@@ -13,7 +13,7 @@ chmod +x setup.sh
 
 Follow the instructions printed by the setup script.
 
-## Method 2: Manual Setup
+## Method 2:
 
 1. **Clone and prepare:**
 
